@@ -1,5 +1,4 @@
 Semana 1 
-<iframe src="https://gifer.com/embed/7d1" width=480 height=360.000 frameBorder="0" allowFullScreen></iframe><p><a href="https://gifer.com">a través de GIFER</a></p>
 
 Ejercicio del cubo
 
