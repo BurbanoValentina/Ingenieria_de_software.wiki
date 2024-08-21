@@ -1,5 +1,8 @@
 Semana 1 
 
+![flow-syntax](https://github.com/user-attachments/assets/f12bd607-88d9-4a1b-8cf2-5943da6c5219)
+
+
 Ejercicio del cubo
 
 ![cubo drawio](https://github.com/user-attachments/assets/31f05550-7bfa-4e9c-b9c9-a71149cd094e)
