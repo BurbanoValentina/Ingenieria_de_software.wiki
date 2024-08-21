@@ -1,4 +1,5 @@
 ## **Ingeniería de Requerimientos**
 
-![200w](https://github.com/user-attachments/assets/0c337dd5-a89f-43ca-a480-fbc4dea39e9a)
+![software-3-5723](https://github.com/user-attachments/assets/19aaebb4-06db-4bbe-a2a1-42bd83e0aa6d)
+
 
