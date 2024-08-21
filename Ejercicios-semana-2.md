@@ -1,12 +1,12 @@
-### SEMANA 2
+# 📝 SEMANA 2 📝
 
 ![user (2)](https://github.com/user-attachments/assets/aa9165ed-09bd-494e-935f-d234730ee003)
 
-_Ejercicio 2.10_
+### 🚧 Ejercicio 2.10 🚧
 
 ![Modista 2 10](https://github.com/user-attachments/assets/7fac6101-c55d-4ca6-9647-d752f7decbd5)
 
-_Ejercicio 2.11_
+### ♻️ Ejercicio 2.11 ♻️
 
 ![Conagua 2 11](https://github.com/user-attachments/assets/760eaa11-ae4d-4d59-a4d2-f3c4eec8de1d)
 
