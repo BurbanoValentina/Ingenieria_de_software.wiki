@@ -1,7 +1,7 @@
 *** Bienvenido !Project Code! 
 Búsqueda de proyectos para dar un gran salto tecnologico, innovando ideas y creando nuevas soluciones hasta creatividad
 
-![200w](https://github.com/user-attachments/assets/40c8e0a2-db48-4ebe-b25f-14ed1de232bf)
+[[https://isil.pe/blog/tecnologia/mejores-herramientas-desarrollo-software/]]
 
 ***  INTRODUCION
 
@@ -9,8 +9,9 @@ En este repositorio no solo creara una comunidad, vision o oportunidad para hace
 
 ***  DESAFIOS
 
-** Desafios emocionantes: Retos para poner a pruebas todas tus habilidades como programador
+Desafios emocionantes: Retos para poner a pruebas todas tus habilidades como programador
 
-** Creación continua: Un entorno donde las ideas y las ganas de aprender te llevaran muy lejos
+Creación continua: Un entorno donde las ideas y las ganas de aprender te llevaran muy 
+lejos
 
-** Colaboración activa: Se va a lograr trabajar con personas que comparten un tipo de vision 
+Colaboración activa: Se va a lograr trabajar con personas que comparten un tipo de vision 
