@@ -1,12 +1,12 @@
-# 🌟 !Project Code! 🌟 
+# 🌟 !PROJECT CODE! 🌟 
 
 Búsqueda de proyectos para dar un gran salto tecnologico, innovando ideas y creando nuevas soluciones hasta creatividad
 
-## 🔥 INTRODUCION 🔥 
+## 🔥 Introducción 🔥 
 
 En este repositorio no solo creara una comunidad, vision o oportunidad para hacer algo que realmente importe, intentaremos crear una tecnologia avanzada a pasos agigantados con la finalidad de crear potencial y ambición en aprender en Github programando con talento y creatividad donde se marcara una diferencia entre las personas.
 
-## 💻 DESAFIOS 💻
+## 💻 Desafios 💻
 
 ✅ /Desafios emocionantes:/ Retos para poner a pruebas todas tus habilidades como programador
 
