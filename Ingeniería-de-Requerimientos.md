@@ -2,6 +2,9 @@
 
 ![software-3-5723](https://github.com/user-attachments/assets/19aaebb4-06db-4bbe-a2a1-42bd83e0aa6d)
 
+![software-27-5723](https://github.com/user-attachments/assets/7df18401-3ccf-4b91-90d1-37bc4c0891cf)
+
+
 ## 📈 ¿Que es Ingeniería de requerimientos? 📈
 
 Es una disciplina dentro de la ingeniería de software que se centra en identificar, documentar, analizar y gestionar los requisitos para el desarrollo de un sistema o software. La idea principal es que el producto final cumpla con todas las necesidades y expectativas de los usuarios tambien como las partes interesadas
