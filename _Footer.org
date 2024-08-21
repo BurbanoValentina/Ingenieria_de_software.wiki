@@ -1,13 +1,16 @@
-Bienvenido !Project Code! Búsqueda de proyectos para dar un gran salto tecnologico, innovando ideas y creando nuevas soluciones hasta creatividad
+*** Bienvenido !Project Code! 
+Búsqueda de proyectos para dar un gran salto tecnologico, innovando ideas y creando nuevas soluciones hasta creatividad
 
- INTRODUCION
+![200w](https://github.com/user-attachments/assets/40c8e0a2-db48-4ebe-b25f-14ed1de232bf)
+
+***  INTRODUCION
 
 En este repositorio no solo creara una comunidad, vision o oportunidad para hacer algo que realmente importe, intentaremos crear una tecnologia avanzada a pasos agigantados con la finalidad de crear potencial y ambición en aprender en Github programando con talento y creatividad donde se marcara una diferencia entre las personas.
 
- DESAFIOS
+***  DESAFIOS
 
-Desafios emocionantes: Retos para poner a pruebas todas tus habilidades como programador
+** Desafios emocionantes: Retos para poner a pruebas todas tus habilidades como programador
 
-Creación continua: Un entorno donde las ideas y las ganas de aprender te llevaran muy lejos
+** Creación continua: Un entorno donde las ideas y las ganas de aprender te llevaran muy lejos
 
-Colaboración activa: Se va a lograr trabajar con personas que comparten un tipo de vision 
+** Colaboración activa: Se va a lograr trabajar con personas que comparten un tipo de vision 
