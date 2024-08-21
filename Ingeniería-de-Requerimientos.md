@@ -18,7 +18,9 @@ _❓ 4. Validación y verificación de requisitos: ❓_ Los requisitos con las p
 
 _🙌 5. Gestion de Requisitos: 🙌_ Los requisitos se mantendrán actualizados a lo largo del ciclo de vida del proyecto es decir mientras mas avanza mas evolucionan hasta pueden cambiar pero lo crucial es manejar y controlar todo los cambios esto asegurara que lleguen desde su origen hasta la implementación y desarrollo de pruebas.
 
+## 🛡️ Importancia de la ingeniería de requisitos 🛡️
 
+Es muy fundamental porque garantizar el sistema de desarrollo que necesita el cliente pero evita por ser muy costoso, nosotros le daremos la adecuada gestion de requisito para reducir el riesgo hasta mejorar la comunicación de todas las partes con la finalidad de asegurar un producto de calidad. Esta es una fase critica del desarrollo de software que establece una base muy solida para construir sistemas que realmente respondan a los usuarios que necesitan y se esperan.
 
 
 
