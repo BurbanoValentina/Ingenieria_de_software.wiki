@@ -22,7 +22,7 @@ _🙌 5. Gestion de Requisitos: 🙌_ Los requisitos se mantendrán actualizados
 
 Es muy fundamental porque garantizar el sistema de desarrollo que necesita el cliente pero evita por ser muy costoso, nosotros le daremos la adecuada gestion de requisito para reducir el riesgo hasta mejorar la comunicación de todas las partes con la finalidad de asegurar un producto de calidad. Esta es una fase critica del desarrollo de software que establece una base muy solida para construir sistemas que realmente respondan a los usuarios que necesitan y se esperan.
 
-### Ciclo de vida del software SDLC
+### 📜 Ciclo de vida del software SDLC 📜
 
 ![image](https://github.com/user-attachments/assets/6118bab4-eeaa-4b9f-846b-726b571ad8ef)
 
