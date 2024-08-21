@@ -14,7 +14,3 @@ En este repositorio no solo creara una comunidad, vision o oportunidad para hace
 lejos
 
 💡 _Colaboración activa:_ Se va a lograr trabajar con personas que comparten un tipo de vision 
-
-### 📖 AUTOR 📖
-
-_Repositorio creado por Valentina Burbano - Ingeniera de software_
