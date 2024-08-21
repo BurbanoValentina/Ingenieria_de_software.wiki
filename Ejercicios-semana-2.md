@@ -1,3 +1,8 @@
+Semana 2
+
+![user (2)](https://github.com/user-attachments/assets/aa9165ed-09bd-494e-935f-d234730ee003)
+
+
 Ejercicio 2.10
 
 ![Modista 2 10](https://github.com/user-attachments/assets/7fac6101-c55d-4ca6-9647-d752f7decbd5)
