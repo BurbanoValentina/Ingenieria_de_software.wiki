@@ -8,13 +8,13 @@ En este repositorio no solo creara una comunidad, vision o oportunidad para hace
 
 ## 💻 Desafios 💻
 
-✅ /Desafios emocionantes:/ Retos para poner a pruebas todas tus habilidades como programador
+✅ _Desafios emocionantes:_ Retos para poner a pruebas todas tus habilidades como programador
 
-🐛 /Creación continua:/ Un entorno donde las ideas y las ganas de aprender te llevaran muy 
+🐛 _Creación continua:_ Un entorno donde las ideas y las ganas de aprender te llevaran muy 
 lejos
 
-💡 /Colaboración activa:/ Se va a lograr trabajar con personas que comparten un tipo de vision 
+💡 _Colaboración activa:_ Se va a lograr trabajar con personas que comparten un tipo de vision 
 
 ### 📖 AUTOR 📖
 
-/Repositorio creado por Valentina Burbano - Ingeniera de software/
+_Repositorio creado por Valentina Burbano - Ingeniera de software_
