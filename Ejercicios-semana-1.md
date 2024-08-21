@@ -1,4 +1,4 @@
-_### 📖 SEMANA 1 📖_
+### 📖 SEMANA 1 📖
 
 ![flow-syntax](https://github.com/user-attachments/assets/f12bd607-88d9-4a1b-8cf2-5943da6c5219)
 
