@@ -10,6 +10,6 @@
 
 ![Conagua 2 11](https://github.com/user-attachments/assets/760eaa11-ae4d-4d59-a4d2-f3c4eec8de1d)
 
-_Ejercicio 3.1_
+### 🚀 Ejercicio 3.1 🚀
 
 ![MayorDeDosNumeros](https://github.com/user-attachments/assets/426614fe-fe85-41b6-893c-dff2bdccbd39)
