@@ -1,3 +1,5 @@
+<div align="center">
+
 # 📝 SEMANA 2 📝
 
 ![user (2)](https://github.com/user-attachments/assets/aa9165ed-09bd-494e-935f-d234730ee003)
