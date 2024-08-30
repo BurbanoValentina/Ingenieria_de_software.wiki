@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🐙 TRABAJO DE CASO FANDROID 🐙
 
 ![Captura de Pantalla 2024-08-30 a la(s) 3 50 51 p m](https://github.com/user-attachments/assets/f108abb4-3039-402b-8627-38f4b9d34e87)
