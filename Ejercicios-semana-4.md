@@ -6,4 +6,4 @@
 
 ### 🎨 Diagrama de clases 🎨
 
-![Diagrama sin título drawio](https://github.com/user-attachments/assets/e64f1808-4f3b-4750-8423-2938a1363e48)
+![Captura de Pantalla 2024-09-06 a la(s) 3 06 59 p m](https://github.com/user-attachments/assets/b3038049-336c-4bde-9293-990b5a30e1a0)
