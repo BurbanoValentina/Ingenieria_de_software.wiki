@@ -1,4 +1,7 @@
+<div align="center">
+
 # SEMANA 8
+![3D_grid](https://github.com/user-attachments/assets/e05ec886-9010-4c8d-aaef-e102810d198c)
 
 ### 🎯Diagrama sistema de viajes y biblioteca🎯
 
