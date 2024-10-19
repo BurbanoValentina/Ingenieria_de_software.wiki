@@ -7,16 +7,24 @@ Es una aplicacion que por medio de una breve investigacion y documentacion vamos
 ## REQUERIMIENTOS FUNCIONALES
 
 * RF001. Registro de usuarios mediante correo electrónico.
-* RF002. Registro por cuentas de redes sociales. RF003. Iniciar sesion
-* RF004. El usuario puede crear un perfil profesional. RF005. Edición de perfiles profesionales.
+* RF002. Registro por cuentas de redes sociales. 
+* RF003. Iniciar sesion
+* RF004. El usuario puede crear un perfil profesional. 
+* RF005. Edición de perfiles profesionales.
 * RF006. Inclusión de información personal.
 * RF007. Inclusión de experiencia laboral.
-* RF008. Inclusión de información de educación. RF009. Inclusión de información de habilidades. RF010. Inclusión de información de certificaciones.
-* RF010. Inclusión de información de certificaciones. RF011. Carga de foto de perfil.
-* RF012. Carga de foto de banner personalizado. RF013. Implementar un sistema de envío de solicitudes de conexión.
+* RF008. Inclusión de información de educación. 
+* RF009. Inclusión de información de habilidades. 
+* RF010. Inclusión de información de certificaciones.
+* RF010. Inclusión de información de certificaciones. 
+* RF011. Carga de foto de perfil.
+* RF012. Carga de foto de banner personalizado. 
+* RF013. Implementar un sistema de envío de solicitudes de conexión.
 * RF014. Implementar un sistema de recepción de solicitudes de conexión.
 * RF015. Actualización de los contactos en un feed de noticias.
-* RF016. Creación de actualizaciones de estado. RF017. Publicación de actualizaciones de estado. RF018. Creación de artículos.
+* RF016. Creación de actualizaciones de estado. 
+* RF017. Publicación de actualizaciones de estado. 
+* RF018. Creación de artículos.
 * RF019. Publicación de artículos.
 * RF020. Creación de contenido multimedia (imágenes, videos, documentos).
 * RF021. Publicación de contenido multimedia.
