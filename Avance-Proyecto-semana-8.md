@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧪 ELITENEXXUS 🧪
+#  ELITENEXXUS 
 
 Es una aplicacion que por medio de una breve investigacion y documentacion vamos a desarrollar como proyecto en el semestre ELITENEXXUS es una pagina que ayudara a las personas a buscar empleo por medio virtual, buscando las mejores opciones hasta que las personas encuentren la mejor opcion.
 
@@ -8,7 +8,7 @@ Es una aplicacion que por medio de una breve investigacion y documentacion vamos
 
 ![1](https://github.com/user-attachments/assets/6eedd504-2178-4841-ae34-bf0c060af065)
 
-## 📚 REQUERIMIENTOS FUNCIONALES 📚
+##  REQUERIMIENTOS FUNCIONALES 
 
 * RF001. Registro de usuarios mediante correo electrónico.
 * RF002. Registro por cuentas de redes sociales. 
